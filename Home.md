@@ -1,4 +1,4 @@
-``# Tölvubraut hópverkefni haust 2016 -  Köttur & Mús Wiki
+# Tölvubraut hópverkefni haust 2016 -  Köttur & Mús Wiki
 
 Eftir:
 * Guðni Natan Gunnarsson
