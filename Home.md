@@ -13,6 +13,6 @@ This wiki contains....
 
 * [[Hver væru næstu skref, ókláruð virkni, endurbætur osfrv| Næstu Skref]]
 
-* Samantekt. Hvernig tókst til, með hvaða hætti var samvinnan.
+* [[Samantekt. Hvernig tókst til, með hvaða hætti var samvinnan|Samvinna]]
 
 * Download and installation instructions
