@@ -7,7 +7,7 @@ Eftir:
 
 This wiki contains....
 
-* Verkefnalýsing
+* [[Verkefnalýsing|Verkefnalýsing]] 
 
 * Verkaskipting og hutföll vinnuframlags hvers nemanda.
 
