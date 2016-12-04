@@ -4,7 +4,7 @@
 
 + Gerði grunn:
     * Scenes kerfi fyrir pygame sem gerir okkur kleift að hafa menu, game over screen osfrv.
-    * Maze generator sem notar DFS algóriþma.
+    * Maze generator sem notar DFS algórisma.
     * Grid kerfi sem borðið er generatað ofaná.
     * Pathfinding algóriþmi af A* gerðinni sem vinnur með grid kerfið
     * Character klasi sem inniheldur m.a. óvininn (Stalker) og mjög flexible collision detection kerfi
