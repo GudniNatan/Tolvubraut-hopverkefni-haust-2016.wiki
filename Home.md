@@ -13,7 +13,7 @@ This wiki contains....
 
 * Hver væru næstu skref, ókláruð virkni, endurbætur osfrv
 
-* Samantekt.Hvernig tóksttil, með hvaða hætti var samvinnan.
+* Samantekt. Hvernig tókst til, með hvaða hætti var samvinnan.
 
 * Download and installation instructions
 
