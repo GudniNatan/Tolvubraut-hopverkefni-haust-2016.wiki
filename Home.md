@@ -16,5 +16,3 @@ This wiki contains....
 * Samantekt. Hvernig tókst til, með hvaða hætti var samvinnan.
 
 * Download and installation instructions
-
-* Browse information and articles on this wiki.
