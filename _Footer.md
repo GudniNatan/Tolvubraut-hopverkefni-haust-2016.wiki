@@ -1,0 +1,1 @@
+*Copyright (c) 2016 Guðni Natan Gunnarsson, Jóhann Rúnarsson & Friðrik Njálsson*
