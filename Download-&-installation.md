@@ -1,0 +1,1 @@
+Þú þarft að hafa python 2.7 og pygame á tölvunni. Sæktu zip skránna af git og runnaðu "lokaverkefni.py"
