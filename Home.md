@@ -1,9 +1,20 @@
-# Welcome to the Tolvubraut-hopverkefni-haust-2016 wiki!
+# Tölvubraut hópverkefni haust 2016 -  Köttur & Mús Wiki
+
+Eftir:
+* Guðni Natan Gunnarsson
+* Jóhann Rúnarsson
+* Friðrik Njálsson
 
 This wiki contains....
 
-* Download it.
+* Verkefnalýsing
+
+* Verkaskipting og hutföll vinnuframlags hvers nemanda.
+
+* Hver væru næstu skref, ókláruð virkni, endurbætur osfrv
+
+* Samantekt.Hvernig tóksttil, með hvaða hætti var samvinnan.
+
+* Download and installation instructions
 
 * Browse information and articles on this wiki.
-
-* Read the...
