@@ -19,7 +19,7 @@
    * [[Forsíða|Home]], [[Verkefnalýsing|Verkefnalýsing]] og þessi síða
 
 ## Jóhann (6 tímar á viku):
-+ Gerði stórann hluta af leiknum:
++ Gerði stórann hluta af leiknum sjálfum:
     * Gerði collision detection á mús: Ef spilað er á easy eða hard erfiðleikastillingum er ekki hægt að fara með mús gegnum veggi.
     * Gerði teleporter pads: Birtast eftir level 5, ef smellt er á teleporter pad færist músin í hinn teleporter padinn.
 + Gerði góðan hluta af wiki:
