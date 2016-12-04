@@ -15,4 +15,4 @@ This wiki contains....
 
 * [[Samantekt. Hvernig tókst til, með hvaða hætti var samvinnan|Samvinna]]
 
-* [Download and installation instructions](https://github.com/GudniNatan/Tolvubraut-hopverkefni-haust-2016/archive/master.zip)
+* [[Download and installation instructions|Download & installation]]
