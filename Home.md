@@ -6,10 +6,10 @@ Eftir:
 * Friðrik Njálsson
 
 This wiki contains....
-`
+
 * [[Verkefnalýsing|Verkefnalýsing]] 
 
-* Verkaskipting og hutföll vinnuframlags hvers nemanda
+* [[Verkaskipting og hutföll vinnuframlags hvers nemanda|Verkaskipting]]
 
 * [[Hver væru næstu skref, ókláruð virkni, endurbætur osfrv| Næstu Skref]]
 
