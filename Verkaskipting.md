@@ -26,9 +26,9 @@
 + Gerði góðan hluta af wiki:
     * [[Samvinna|Samvinna]], [[Næstu Skref|Næstu Skref]] og [[Download & installation|Download & installation]]
 
-## Friðrik (? tímar á viku):
+## Friðrik (6 tímar á viku):
 + Gerði gagnagrunnstengingu:
-    * ...
+    * Heldur utan um stig og nafn notanda eftir að hann spilar og velur það.
 + Gerði high-score kerfi:
-    * ...
+    * Í valmynd getur maður séð efstu 10 spilara leiksins
 
